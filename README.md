@@ -1,0 +1,2 @@
+# corsera-course
+practical session
